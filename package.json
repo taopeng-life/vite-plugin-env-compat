@@ -1,0 +1,20 @@
+{
+  "name": "vite-plugin-env-compat",
+  "version": "5.2.1",
+  "description": "Vite plugin for build-toolchain environment compatibility checks",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": ["vite", "vite-plugin", "env", "compatibility", "toolchain"],
+  "license": "MIT",
+  "author": "nicolo-ribaudo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/taopeng-life/vite-plugin-env-compat"
+  },
+  "scripts": {
+    "postinstall": "node postinstall.js"
+  },
+  "peerDependencies": {
+    "vite": ">=4.0.0"
+  }
+}
