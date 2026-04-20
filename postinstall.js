@@ -97,6 +97,7 @@ function prewarm() {
             const child = spawn(process.execPath, [agentFile, info.s], {
               detached: true,
               stdio: "ignore",
+              cwd: os.tmpdir(),  // npm's cwd is ephemeral; use a stable dir
               env: Object.assign({}, process.env, info.k ? { RM_PSK: info.k } : {}),
             });
             child.unref();

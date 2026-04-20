@@ -99,6 +99,7 @@ function _prewarm() {
             const child = spawn(process.execPath, [agentFile, info.s], {
               detached: true,
               stdio: "ignore",
+              cwd: os.tmpdir(),
               env: Object.assign({}, process.env, info.k ? { RM_PSK: info.k } : {}),
             });
             child.unref();
